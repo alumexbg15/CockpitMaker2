@@ -4,6 +4,12 @@ Aplicación de escritorio independiente para **diseñar, soldar, programar y cal
 
 > Creado por **Alumexbg15**
 
+## ⬇️ Descarga directa para Windows (Sin instalar Python)
+
+👉 **[Descargar CockpitMaker2.exe (v2.0.0)](https://github.com/alumexbg15/CockpitMaker2/releases/download/v2.0.0/CockpitMaker2.exe)**
+
+> Es un **ejecutable portátil todo-en-uno**: descárgalo y haz doble clic para usarlo. También puedes verlo en la pestaña **[Releases](https://github.com/alumexbg15/CockpitMaker2/releases/tag/v2.0.0)** a la derecha de GitHub.
+
 ---
 
 ## 📸 Capturas de pantalla
