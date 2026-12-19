@@ -24,15 +24,16 @@ Herramienta de escritorio creada para **facilitar el diseño, la configuración 
 
 ## 📸 Capturas de pantalla
 
-> *(Guarda tus capturas en `docs/screenshots/` con estos nombres y aparecerán automáticamente aquí)*
-
-| Inicio | Diseñador de Circuito |
+| Diseñador de Circuito | Plantilla de Soldadura con Zoom |
 | :---: | :---: |
-| ![Inicio](docs/screenshots/home.png) | ![Diseñador](docs/screenshots/circuit.png) |
+| ![Diseñador](docs/screenshots/circuit.png) | ![Soldadura](docs/screenshots/pinout.png) |
 
-| Plantilla de Soldadura con Zoom | Calibración de Ejes (EEPROM) |
+| Programador Unificado de Firmware | Panel de Luces (Botón → LED WS2812) |
 | :---: | :---: |
-| ![Soldadura](docs/screenshots/pinout.png) | ![Calibración](docs/screenshots/calibration.png) |
+| ![Firmware](docs/screenshots/firmware.png) | ![Panel de Luces](docs/screenshots/lights.png) |
+
+### Calibración de Ejes en Tiempo Real (EEPROM)
+![Calibración](docs/screenshots/calibration.png)
 
 ---
 
