@@ -462,7 +462,7 @@ def generate_dynamic_buttonbox_ino(elementos_circuito_ui: list, sketch_dir: str)
 
     codigo_ino = f"""/*
   Firmware dinámico: hasta 6 Sliders (0-1023 con calibración EEPROM) + {num_btns} Botones + 6 Encoders Rotativos
-  Generado automáticamente por SP2_CockpitMaker
+  Generado automáticamente por CockpitMaker 2
 */
 #include <EEPROM.h>
 #include <Joystick.h>
@@ -1123,7 +1123,7 @@ def generate_combined_arduino_ino(
     telemetry_channels: list[dict] | None = None,
     fqbn: str = "arduino:avr:leonardo",
 ) -> str:
-    """Genera un sketch unificado de Entrada (HID/Serial) + Salida (Telemetría SP2)."""
+    """Genera un sketch unificado de Entrada (HID/Serial) + Salida (LEDs/Servos/Motores/Displays)."""
     os.makedirs(sketch_dir, exist_ok=True)
     ino_name = os.path.basename(os.path.normpath(sketch_dir)) + ".ino"
     target_ino = os.path.join(sketch_dir, ino_name)
@@ -1199,9 +1199,9 @@ def generate_combined_arduino_ino(
 
     code = f"""/*
   =============================================================================
-  SP2_CockpitMaker — Firmware Unificado ENTRADA + SALIDA
+  CockpitMaker 2 — Firmware Unificado ENTRADA + SALIDA
   - Entradas: {num_btns} botones, ejes analógicos y encoders ({'USB HID + Serial' if use_hid else 'Serial BTN:x'})
-  - Salidas Telemetría SP2: Tira WS2812 (L1), LEDs WS2812 individuales (B1..B16),
+  - Salidas Auxiliares: Tira WS2812 (L1), LEDs WS2812 individuales (B1..B16),
     LEDs digitales (B1..B16), Servos (S1..S4), Motor PWM / HW-095 (M1..M4) y Displays TM1637 (D1,D2)
   =============================================================================
 */

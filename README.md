@@ -1,6 +1,6 @@
 # 🎛️ CockpitMaker 2 (v2.0.0)
 
-Aplicación de escritorio independiente para **diseñar, soldar, programar y calibrar Button Boxes USB HID universales** (compatibles con cualquier simulador o juego de PC: MSFS, DCS, X-Plane, SimplePlanes, Euro Truck, Assetto Corsa, etc.).
+Herramienta de escritorio creada para **facilitar el diseño, la configuración y ayudar en el desarrollo de pequeños proyectos de electrónica y Button Boxes USB HID** con Arduino y ESP32-S3, sin necesidad de escribir código desde cero.
 
 > Creado por **Alumexbg15**
 
@@ -9,6 +9,16 @@ Aplicación de escritorio independiente para **diseñar, soldar, programar y cal
 👉 **[Descargar CockpitMaker2.exe (v2.0.0)](https://github.com/alumexbg15/CockpitMaker2/releases/download/v2.0.0/CockpitMaker2.exe)**
 
 > Es un **ejecutable portátil todo-en-uno**: descárgalo y haz doble clic para usarlo. También puedes verlo en la pestaña **[Releases](https://github.com/alumexbg15/CockpitMaker2/releases/tag/v2.0.0)** a la derecha de GitHub.
+
+---
+
+## 🎯 ¿Para qué sirve?
+
+**CockpitMaker 2** simplifica todo el flujo de creación de botoneras y pequeños proyectos de hardware USB HID:
+1. **Diseñas tu circuito visualmente** asignando cada pin a botones, interruptores, potenciómetros (ejes), encoders, LEDs WS2812, servos o ventiladores PWM.
+2. **Consultas el pinout de soldadura con zoom** para cablear y soldar tu placa sin errores.
+3. **Generas y grabas el firmware automáticamente** en 1 clic sin pelear con librerías ni código.
+4. **Calibras tus ejes en tiempo real** y guardas los topes directamente en la **EEPROM de la placa** para que Windows los reconozca de `0%` a `100%` en cualquier aplicación o simulador.
 
 ---
 
@@ -35,7 +45,7 @@ Aplicación de escritorio independiente para **diseñar, soldar, programar y cal
 - **Programador de Firmware integrado**: genera, compila y sube el firmware USB HID directamente a la placa sin abrir Arduino IDE.
 - **Calibración Hardware en EEPROM**:
   - Calibra el recorrido real de tus ejes (`Auto-Rango`, `📍Mín / 📍Máx` o por grados `Pot° → Útil°`, p.ej. `300° → 90°`) + inversión de eje.
-  - Guarda los límites en la **EEPROM de la placa**: Windows (`joy.cpl`) y cualquier juego ven el `0%–100%` real incluso con CockpitMaker 2 cerrado.
+  - Guarda los límites en la **EEPROM de la placa**: Windows (`joy.cpl`) detecta el `0%–100%` real incluso con CockpitMaker 2 cerrado.
 - **Panel de Luces**: sincroniza LEDs WS2812 con botones físicos.
 - **Interfaz adaptable**: barra lateral retráctil a iconos grandes (`82 px`) u ocultable (`☰`).
 
@@ -50,7 +60,7 @@ Aplicación de escritorio independiente para **diseñar, soldar, programar y cal
 
 ---
 
-## 🧰 Lista de materiales (BOM)
+## 🧰 Lista de materiales recomendada (BOM)
 
 - **Microcontroladores**: Arduino Pro Micro (ATmega32U4), Arduino Leonardo R3, ESP32-S3 SuperMini o ESP32-S3 DevKitC-1.
 - **Ejes analógicos**: Potenciómetros lineales **WH148 5 kΩ (B5K, eje 15 mm, 300°)** con perillas.
@@ -60,13 +70,8 @@ Aplicación de escritorio independiente para **diseñar, soldar, programar y cal
 
 ---
 
-## 🚀 Descarga e instalación
+## 🚀 Ejecutar o compilar desde código fuente
 
-### Opción 1 — Ejecutable portátil (Recomendado)
-1. Ve a la pestaña **[Releases](../../releases)** de este repositorio.
-2. Descarga `CockpitMaker2.exe` y ejecútalo directamente (no requiere instalar Python).
-
-### Opción 2 — Ejecutar o compilar desde código fuente
 ```powershell
 pip install -r requirements.txt
 python cockpitmaker2_app.py
@@ -78,6 +83,9 @@ python build_cockpitmaker2.py
 
 ---
 
-## 📄 Licencia
+## 📄 Licencia (Uso Personal — Prohibido el Uso Comercial)
 
-Distribuido bajo licencia **MIT**. Consulta [LICENSE](LICENSE) para más detalles.
+Este proyecto se distribuye bajo licencia **[Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)** (ver [LICENSE](LICENSE)):
+
+- ✅ **Permitido:** descargar, usar gratuitamente, estudiar, modificar y compartir mejoras para proyectos personales o educativos, citando a **Alumexbg15** y manteniendo la misma licencia.
+- 🚫 **Prohibido comercializar:** no se permite vender, revender, incluir en productos/kits comerciales ni monetizar este software, sus firmwares o derivados sin autorización expresa por escrito de **Alumexbg15**.
