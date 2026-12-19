@@ -1,0 +1,92 @@
+[
+    {
+        "pin": "Pin A0 (PF7)",
+        "activo": true,
+        "funcion": "Eje 1 (A0)"
+    },
+    {
+        "pin": "Pin A1 (PF6)",
+        "activo": true,
+        "funcion": "Eje 2 (A1)"
+    },
+    {
+        "pin": "Pin A2 (PF5)",
+        "activo": true,
+        "funcion": "Eje 3 (A2)"
+    },
+    {
+        "pin": "Pin A3 (PF4)",
+        "activo": true,
+        "funcion": "Eje 4 (A3)"
+    },
+    {
+        "pin": "Pin 0 (RX)",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 1 (TX)",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 2 (SDA)",
+        "activo": true,
+        "funcion": "Botón 1"
+    },
+    {
+        "pin": "Pin 3 (SCL)",
+        "activo": true,
+        "funcion": "Botón 2"
+    },
+    {
+        "pin": "Pin 4 (A6)",
+        "activo": true,
+        "funcion": "Botón 3"
+    },
+    {
+        "pin": "Pin 5 (PWM)",
+        "activo": true,
+        "funcion": "Botón 4"
+    },
+    {
+        "pin": "Pin 6 (A7 / PWM)",
+        "activo": true,
+        "funcion": "Botón 5"
+    },
+    {
+        "pin": "Pin 7 (INT4)",
+        "activo": true,
+        "funcion": "Botón 6"
+    },
+    {
+        "pin": "Pin 8 (A8)",
+        "activo": true,
+        "funcion": "Tira LED WS2812 #1"
+    },
+    {
+        "pin": "Pin 9 (A9 / PWM)",
+        "activo": true,
+        "funcion": "Botón 7"
+    },
+    {
+        "pin": "Pin 10 (A10 / PWM)",
+        "activo": true,
+        "funcion": "Botón 8"
+    },
+    {
+        "pin": "Pin 14 (MISO)",
+        "activo": true,
+        "funcion": "Botón 9"
+    },
+    {
+        "pin": "Pin 15 (SCK)",
+        "activo": true,
+        "funcion": "Botón 10"
+    },
+    {
+        "pin": "Pin 16 (MOSI)",
+        "activo": true,
+        "funcion": "Botón 11"
+    }
+]

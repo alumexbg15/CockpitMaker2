@@ -1,0 +1,157 @@
+[
+    {
+        "pin": "Pin 1",
+        "activo": true,
+        "funcion": "Botón 1"
+    },
+    {
+        "pin": "Pin 2",
+        "activo": true,
+        "funcion": "Botón 2"
+    },
+    {
+        "pin": "Pin 3",
+        "activo": true,
+        "funcion": "Botón 3"
+    },
+    {
+        "pin": "Pin 4",
+        "activo": true,
+        "funcion": "Tira LED WS2812 #1"
+    },
+    {
+        "pin": "Pin 5",
+        "activo": true,
+        "funcion": "Botón 4"
+    },
+    {
+        "pin": "Pin 6",
+        "activo": true,
+        "funcion": "Botón 5"
+    },
+    {
+        "pin": "Pin 7 (TFT BLK)",
+        "activo": true,
+        "funcion": "TFT 1 - BLK (LED)"
+    },
+    {
+        "pin": "Pin 8 (TFT RST)",
+        "activo": true,
+        "funcion": "TFT 1 - RST"
+    },
+    {
+        "pin": "Pin 9 (TFT DC)",
+        "activo": true,
+        "funcion": "TFT 1 - DC"
+    },
+    {
+        "pin": "Pin 10 (TFT CS)",
+        "activo": true,
+        "funcion": "TFT 1 - CS"
+    },
+    {
+        "pin": "Pin 11 (TFT MOSI)",
+        "activo": true,
+        "funcion": "TFT 1 - MOSI (SDA)"
+    },
+    {
+        "pin": "Pin 12 (TFT SCK)",
+        "activo": true,
+        "funcion": "TFT 1 - SCK (SCL)"
+    },
+    {
+        "pin": "Pin 13",
+        "activo": true,
+        "funcion": "Botón 6"
+    },
+    {
+        "pin": "Pin 14",
+        "activo": true,
+        "funcion": "Botón 7"
+    },
+    {
+        "pin": "Pin 15",
+        "activo": true,
+        "funcion": "Botón 8"
+    },
+    {
+        "pin": "Pin 16",
+        "activo": true,
+        "funcion": "Botón 9"
+    },
+    {
+        "pin": "Pin 17",
+        "activo": true,
+        "funcion": "Botón 10"
+    },
+    {
+        "pin": "Pin 18",
+        "activo": true,
+        "funcion": "Botón 11"
+    },
+    {
+        "pin": "Pin 21",
+        "activo": true,
+        "funcion": "Botón 12"
+    },
+    {
+        "pin": "Pin 35",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 36",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 37",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 38",
+        "activo": true,
+        "funcion": "Botón 13"
+    },
+    {
+        "pin": "Pin 39",
+        "activo": true,
+        "funcion": "Botón 14"
+    },
+    {
+        "pin": "Pin 40",
+        "activo": true,
+        "funcion": "Botón 15"
+    },
+    {
+        "pin": "Pin 41",
+        "activo": true,
+        "funcion": "Botón 16"
+    },
+    {
+        "pin": "Pin 42",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 45 (Strap)",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 46 (Strap)",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 47",
+        "activo": false,
+        "funcion": "Libre"
+    },
+    {
+        "pin": "Pin 48 (RGB LED)",
+        "activo": false,
+        "funcion": "Libre"
+    }
+]

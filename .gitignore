@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller / builds / binarios pesados
+build/
+dist/
+build_sketches/
+*.exe
+*.msi
+*.zip
+
+# Configuración personal (puertos COM locales)
+config.json
+*.log
+*.tmp
+
+# Sistema / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
