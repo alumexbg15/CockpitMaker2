@@ -4,11 +4,18 @@ Herramienta de escritorio creada para **facilitar el diseño, la configuración 
 
 > Creado por **Alumexbg15**
 
-## ⬇️ Descarga directa para Windows (Sin instalar Python)
+## ⬇️ Descarga e instalación fácil para Windows (Todo-en-uno, sin instalar Python)
 
-👉 **[Descargar CockpitMaker2.exe (v2.0.0)](https://github.com/alumexbg15/CockpitMaker2/releases/download/v2.0.0/CockpitMaker2.exe)**
+Elige la opción que prefieras (ambas incluyen Python, librerías, `arduino-cli`, perfiles y pinouts):
 
-> Es un **ejecutable portátil todo-en-uno**: descárgalo y haz doble clic para usarlo. También puedes verlo en la pestaña **[Releases](https://github.com/alumexbg15/CockpitMaker2/releases/tag/v2.0.0)** a la derecha de GitHub.
+1. **Instalador clásico de Windows (Recomendado — crea acceso directo en el Escritorio y Menú Inicio):**  
+   👉 **[Descargar CockpitMaker2_Setup_v2.0.0.exe](https://github.com/alumexbg15/CockpitMaker2/releases/download/v2.0.0/CockpitMaker2_Setup_v2.0.0.exe)**  
+   *(También está incluido dentro de la carpeta [`Ejecutable/`](Ejecutable/) si descargas el repositorio como ZIP).*
+
+2. **Versión portátil (sin instalar, solo doble clic):**  
+   👉 **[Descargar CockpitMaker2.exe (v2.0.0)](https://github.com/alumexbg15/CockpitMaker2/releases/download/v2.0.0/CockpitMaker2.exe)**
+
+> Todos los archivos están disponibles en la pestaña **[Releases](https://github.com/alumexbg15/CockpitMaker2/releases/tag/v2.0.0)** a la derecha de GitHub.
 
 ---
 
